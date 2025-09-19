@@ -1,0 +1,147 @@
+.rich-text-editor {
+  max-width: 800px;
+  margin: 20px auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  background: #f8f9fa;
+  border-radius: 8px 8px 0 0;
+}
+
+.toolbar-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease;
+}
+
+.toolbar-button:hover {
+  background: #f0f0f0;
+  border-color: #ccc;
+  color: #333;
+}
+
+.toolbar-button.active {
+  color:#05dcf8;
+  border-color: #007acc;
+}
+
+
+.editor-container {
+  min-height: 400px;
+  padding: 20px;
+}
+
+.editor {
+  outline: none;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  min-height: 350px;
+}
+
+.editor h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+  font-weight: bold;
+}
+
+.editor h2 {
+  font-size: 1.5em;
+  margin: 0.83em 0;
+  font-weight: bold;
+}
+
+.editor blockquote {
+  margin: 1em 0;
+  padding: 0 1em;
+  border-left: 4px solid #ddd;
+  color: #666;
+  font-style: italic;
+  background: #f9f9f9;
+}
+
+.editor ul,
+.editor ol {
+  margin: 1em 0;
+  padding-left: 2em;
+}
+
+.editor li {
+  margin: 0.5em 0;
+}
+
+.editor code {
+  background: #f4f4f4;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9em;
+  color: #05dcf8;
+}
+
+
+.editor p {
+  margin: 1em 0;
+}
+
+.editor p:first-child {
+  margin-top: 0;
+}
+
+.editor p:last-child {
+  margin-bottom: 0;
+}
+
+.editor [data-slate-placeholder] {
+  color: #aaa;
+  pointer-events: none;
+  user-select: none;
+  display: inline-block;
+  width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  opacity: 0.333;
+}
+
+.editor [data-slate-selected] {
+  background: rgba(0, 122, 204, 0.2);
+}
+
+.editor:focus {
+  outline: none;
+}
+
+.check-list-item {
+  margin: 4px 0;
+  padding: 4px 0;
+}
+
+.check-list-item input[type="checkbox"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.check-list-item span {
+    flex: 1;
+}
