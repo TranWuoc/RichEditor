@@ -1,7 +1,7 @@
 .rich-text-editor {
   max-width: 800px;
   margin: 20px auto;
-  border: 1px solid #ddd;
+  border: 2px solid #ddd;
   border-radius: 8px;
   background: white;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -58,6 +58,10 @@
   line-height: 1.6;
   color: #333;
   min-height: 350px;
+}
+
+.rich-text-editor.focused {
+  border: 2px solid #007acc;
 }
 
 .editor h1 {
@@ -144,4 +148,73 @@
 
 .check-list-item span {
     flex: 1;
+}
+
+.link-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.link-modal {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 400px;
+}
+
+.link-modal h4 {
+  margin: 0 0 16px 0;
+  color: #374151;
+}
+
+.link-modal input {
+  width: 70%;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.modal-buttons button {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.modal-buttons button[type="submit"] {
+  background: #007acc;
+  color: white;
+  border-color: #007acc;
+}
+
+.modal-buttons button:hover {
+  background: #f3f4f6;
+}
+
+.modal-buttons button[type="submit"]:hover {
+  background: #005999;
+}
+
+a.link {
+  color: #05dcf8;
+  text-decoration: underline;
 }
